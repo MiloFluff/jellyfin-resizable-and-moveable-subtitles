@@ -1,0 +1,23 @@
+---
+name: "Movable and Sizable Subtitles"
+guid: "b3f21054-8d26-4d41-946e-da7738c33312"
+version: "1.2.0.0"
+targetAbi: "10.9.0.0"
+framework: "net8.0"
+owner: "RobinNotHood"
+overview: "Move and resize subtitles while watching, with mouse or touch."
+description: >-
+  Adds a move / resize subtitles button to the Jellyfin web player. In adjust
+  mode you drag to move and scroll (mouse) or pinch (touch) to resize, or use
+  the arrow keys and the on-screen size slider. Works with text, ASS and PGS
+  subtitles; position and size are remembered per device.
+category: "General"
+artifacts:
+  - "Jellyfin.Plugin.MovableSubtitles.dll"
+changelog: >-
+  v1.2.0: the button now actually appears. The script tag is added while
+  index.html is served (earlier versions pointed it at a wrong URL and needed
+  write access to the web client). New adjust mode: drag to move, scroll or
+  pinch to resize, keyboard nudging, size slider. Now also moves native
+  browser subtitles and ASS / PGS subtitles, not only Jellyfin's custom
+  subtitle element.
