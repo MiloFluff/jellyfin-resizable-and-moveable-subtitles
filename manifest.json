@@ -6,6 +6,15 @@
     "description": "Better subtitle control for Jellyfin. Move and resize subtitles while watching: drag to move, scroll or pinch to resize, or use the on-screen controls. Works with mouse and touch.",
     "overview": "Move and resize subtitles while watching, with mouse or touch.",
     "owner": "RobinNotHood",
-    "versions": []
+    "versions": [
+      {
+        "version": "1.2.0.0",
+        "changelog": "Release v1.2.0",
+        "targetAbi": "10.9.0.0",
+        "sourceUrl": "https://github.com/MiloFluff/jellyfin-resizable-and-moveable-subtitles/releases/download/v1.2.0/movable-subtitles_1.2.0.zip",
+        "checksum": "82fdc1c8a439dde139d210baa8dc1074",
+        "timestamp": "2026-12-13T23:05:54Z"
+      }
+    ]
   }
 ]
