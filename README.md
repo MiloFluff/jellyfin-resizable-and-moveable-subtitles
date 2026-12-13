@@ -48,7 +48,7 @@ In Jellyfin, go to **Dashboard -> Plugins -> Repositories -> + New Repository** 
 | Field           | Value                                                                                                      |
 | --------------- | ---------------------------------------------------------------------------------------------------------- |
 | Repository Name | `Movable and Sizable Subtitles`                                                                            |
-| Repository URL  | `https://raw.githubusercontent.com/MiloFluff/jellyfin/main/manifest.json` |
+| Repository URL  | `https://raw.githubusercontent.com/MiloFluff/jellyfin-resizable-and-moveable-subtitles/main/manifest.json` |
 
 Then open the plugin catalog, install *Movable and Sizable Subtitles* and **restart Jellyfin**.
 After the restart reload the web client once (close the tab / app and open it again).
@@ -58,7 +58,7 @@ reload the web client.
 
 ## Manual install
 
-1. Download the latest `movable-subtitles_*.zip` from the [Releases page](https://github.com/MiloFluff/jellyfin/releases).
+1. Download the latest `movable-subtitles_*.zip` from the [Releases page](https://github.com/MiloFluff/jellyfin-resizable-and-moveable-subtitles/releases).
 2. Extract it into a new folder called `MovableSubtitles` inside your Jellyfin `plugins` directory:
    - Linux: `/var/lib/jellyfin/plugins/MovableSubtitles/`
    - Windows: `%ProgramData%\Jellyfin\Server\plugins\MovableSubtitles\`
